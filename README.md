@@ -33,3 +33,5 @@ Repositorio central de documentación técnica, modelado de procesos, diseño de
 ├── pitch/
 │   └── pitch_personal.mp4              # Video pitch personal (perfil profesional ADSO)
 └── README.md
+└── Registro SGVA.png
+
